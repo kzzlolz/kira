@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11101b">
+<title>Privacy Policy — Kira</title>
+<style>
+:root{color-scheme:dark;--bg:#100f19;--panel:#191725;--text:#eeeaf7;--muted:#aaa3bb;--accent:#c5a8ff;--line:#302a40}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#30234b 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,Segoe UI,sans-serif;padding:48px 18px}
+main{max-width:820px;margin:auto;background:rgba(25,23,37,.94);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,5vw,52px);box-shadow:0 24px 80px #0005}
+.eyebrow{color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:.45rem 0}h2{font-size:1.15rem;color:#d9c8ff;margin:2rem 0 .35rem}p,li{color:#d1ccdc}a{color:var(--accent)}.muted,footer{color:var(--muted);font-size:.9rem}.rule{height:1px;background:var(--line);margin:26px 0}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">Kira · Server bot</div>
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated: 15 December 2026</p>
+<div class="rule"></div>
+<p>This Privacy Policy explains what information Kira processes when used in the Discord server where it is installed, why that information is used, and what choices may be available to you.</p>
+<h2>1. Information Kira processes</h2>
+<p>Depending on which features are enabled, Kira may store or process:</p>
+<ul><li><strong>Discord identifiers:</strong> user IDs, server (guild) IDs, channel IDs, message IDs, role IDs, and moderator IDs needed to operate configured features.</li><li><strong>Server settings:</strong> configured channel and role selections and reaction-role mappings.</li><li><strong>Moderation records:</strong> warning reasons, the affected member's ID, the moderator's ID, and the date and time of the warning. The bot's warnings command displays up to the 10 most recent records for a member.</li><li><strong>Birthday information:</strong> the month and day provided by a member or set by an authorized administrator, plus the member's choice about whether a public birthday greeting is allowed. A birthday is private by default.</li><li><strong>Verification information:</strong> the member, server, and temporary verification-channel IDs needed to manage an outstanding verification. The pending record is removed after successful verification.</li><li><strong>Discord information needed at runtime:</strong> member and server information returned by Discord so Kira can perform the requested feature.</li></ul>
+<h2>2. How information is used</h2>
+<p>Kira uses this information to provide its configured features: manage reaction roles, create and track verification channels, send welcome and boost announcements, manage birthday greetings and temporary birthday roles, and support moderation commands and records. Kira may send operational and moderation notices to the server's configured log channel.</p>
+<h2>3. Messages and content</h2>
+<p>Kira is configured with Discord message-content access, but the current bot features are not designed to maintain a general archive of ordinary server messages. If you use a command or feature that includes text—such as a moderation reason or birthday greeting—that text may be processed to carry out the feature and may appear in the server's configured logs.</p>
+<h2>4. Sharing</h2>
+<p>Kira does not provide member information to advertisers. Information is processed through Discord and the service used to host Kira. Those providers may process information under their own terms and privacy policies. Information may also be visible to server staff through Discord features, moderation records, or the server's configured log channel, depending on their permissions and settings.</p>
+<h2>5. Storage and retention</h2>
+<p>Kira stores feature data in a local SQLite database on its hosting environment. Birthday records remain until removed by an authorized administrator or otherwise changed through the bot. Warning records and server settings may remain in the database; this version of Kira does not provide an automatic retention period for all such records. Pending verification records are removed after successful verification. Hosting backups, provider logs, and Discord records may have separate retention periods controlled by those providers.</p>
+<h2>6. Your choices and requests</h2>
+<p>You can use <code>/birthday-privacy</code> to choose whether your birthday may be announced publicly. Contact the server's owner or staff to ask about correcting or removing information stored by Kira. An authorized administrator can remove a saved birthday with the bot's birthday removal command. Some information may remain in provider backups, platform records, or logs outside Kira's direct control.</p>
+<h2>7. Security</h2>
+<p>Reasonable care should be taken to protect access to Kira's hosting environment and database. No online service or storage method can be guaranteed completely secure. Do not share passwords, authentication tokens, or other sensitive account credentials with server staff or in public channels.</p>
+<h2>8. Children and Discord</h2>
+<p>Kira is a Discord bot and does not change Discord's minimum age requirements. You must meet the minimum age requirement that applies to you under Discord's terms and the laws where you live.</p>
+<h2>9. Changes and contact</h2>
+<p>This policy may be updated when Kira's features or data practices change. The latest version will be published here. For privacy questions or requests relating to Kira's stored data, contact the server's owner or staff through the associated Discord server.</p>
+<footer><div class="rule"></div>Kira · Privacy Policy</footer>
+</main></body></html>
